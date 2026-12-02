@@ -109,5 +109,5 @@ No runtime dependencies beyond the Python standard library.
 
 ## Author
 
-**Nihal Yadav** — AI Trainer (LLM evaluation & software engineering) · M.Tech AI & ML, IIT Delhi
+**Nihal Yadav** — AI Trainer (LLM evaluation & software engineering) · B.Tech AI & ML, AKGEC Ghaziabad
 [GitHub](https://github.com/NIHAL670) · [LinkedIn](https://linkedin.com/in/nihal-yadav-5131582b8)
